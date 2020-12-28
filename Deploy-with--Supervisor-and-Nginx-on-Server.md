@@ -1,0 +1,3 @@
+We will deploy this flask project on the server using Nginx and Supervisor. I will be using Raspberry Pi. You can use a server with SSH access.
+
+To be continued...
